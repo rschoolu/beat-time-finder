@@ -12,5 +12,5 @@ You can export the results it prints into a .txt file, which includes the date w
 I hope you appreciate this "lil tool" (as the first comment I wrote) and find it useful when curing your beat-finding annoyances.
 
 ## Updates for the future:
-- Tkinter GUI version
+- Tkinter GUI version (DONE)
 - PyInstaller bundled version, released in releases
